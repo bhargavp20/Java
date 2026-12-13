@@ -121,11 +121,11 @@ The tax rate is entered as a decimal fraction: `0.05` means 5%, and `0.20` means
 
 ### Employee input and program execution
 
-![Terminal showing employee input and payroll execution](assets/payroll-input.webp)
+![Terminal showing employee input and payroll execution](assets/payroll-input.png)
 
 ### Payroll details and execution log
 
-![Terminal showing formatted payroll details and execution log](assets/payroll-output.webp)
+![Terminal showing formatted payroll details and execution log](assets/payroll-output.png)
 
 ## How to compile and run
 
