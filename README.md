@@ -40,6 +40,7 @@ From the project root:
 ```sh
 chmod +x run.sh
 ./run.sh
+java -cp ./out enterprise.payroll.PayrollMain
 ```
 
 The script uses standard `find`, `javac`, and `java`; source code is identical on Windows and Linux.
